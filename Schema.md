@@ -12,10 +12,10 @@
 | created_at      | datetime  | not null                  |
 | udpated_at      | datetime  | not null                  |
 
-index on username, unique: true
-index on email, unique: true
-index on session_token, unique: true
-index on organization_id
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
+* index on organization_id
 
 ## Organization
 * id
