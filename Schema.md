@@ -35,11 +35,13 @@
 | `details`         | string    |                           |
 | `code`            | string    | not null, unique, indexed |
 | `organization_id` | integer   | not null, indexed         |
+| `ended`           | boolean   | not null, indexed         |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 * index on code, unique: true
 * index on organization_id
+* index on ended
 
 ## `question`
 
@@ -50,9 +52,11 @@
 | `user_id`     | integer   | not null, indexed     |
 | `event_id`    | integer   | not null, indexed     |
 | `created_at`  | datetime  | not null              |
+| `answered`    | boolean   | not null, indexed     |
 
 * index on user_id
 * index on event_id
+* index on answered
 
 ## Vote
 * user_id
