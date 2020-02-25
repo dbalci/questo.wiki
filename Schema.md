@@ -26,12 +26,20 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-## Event
-* id
-* title
-* details
-* code
-* organization_id
+## `event`
+
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `title`           | string    | not null                  |
+| `details`         | string    |                           |
+| `code`            | string    | not null, unique, indexed |
+| `organization_id` | integer   | not null, indexed         |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+* index on code, unique: true
+* index on organization_id
 
 ## Question
 * id
