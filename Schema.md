@@ -2,15 +2,15 @@
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
-| email           | string    | not null, indexed, unique |
-| password_digest | password  | not null                  |
-| session_token   | string    | not null, indexed, unique |
-| organization_id | integer   | not null, indexed         |
-| is_admin        | boolean   | not null                  |
-| created_at      | datetime  | not null                  |
-| udpated_at      | datetime  | not null                  |
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `email`           | string    | not null, indexed, unique |
+| `password_digest` | password  | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `organization_id` | integer   | not null, indexed         |
+| `is_admin`        | boolean   | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `udpated_at`      | datetime  | not null                  |
 
 * index on username, unique: true
 * index on email, unique: true
