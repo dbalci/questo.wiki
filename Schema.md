@@ -41,11 +41,18 @@
 * index on code, unique: true
 * index on organization_id
 
-## Question
-* id
-* content
-* user_id
-* event_id
+## `question`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `body`        | text      | not null              |
+| `user_id`     | integer   | not null, indexed     |
+| `event_id`    | integer   | not null, indexed     |
+| `created_at`  | datetime  | not null              |
+
+* index on user_id
+* index on event_id
 
 ## Vote
 * user_id
