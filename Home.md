@@ -4,6 +4,6 @@ Sli.do clone for fullstack project.
 
 * MVP list
 * [Schema](https://github.com/dbalci/questo/wiki/Schema)
-* Sample State
+* [Sample State] (https://github.com/dbalci/questo/wiki/Sample-State)
 * Frontend routes and components
 * Backend routes
