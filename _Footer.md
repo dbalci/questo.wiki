@@ -1,3 +1,5 @@
 Problematic parts:
-  * Question voting ==> not null?
-  
+  *Schema  
+    * Question voting ==> not null?
+  *Sample State
+    * Joined tables?
