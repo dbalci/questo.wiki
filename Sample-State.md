@@ -34,38 +34,39 @@
             organization_id: 2,
             ended: true
         },
-    }
-    2: {
-        id: 2,
-        title: "Greenware Ewerywhere",
-        details: "...",
-        code: "Roa30L",
-        organization_id: 1,
-        ended: true
-        },
-    }
+        
+        2: {
+            id: 2,
+            title: "Greenware Ewerywhere",
+            details: "...",
+            code: "Roa30L",
+            organization_id: 1,
+            ended: true
+            },
+     }
+    
 
     questions: {
-      1: {
-        id: 1,
-        body: "Do we have to pay?",
-        user_id: 1,
-        event_id: 1
-      },
+        1: {
+            id: 1,
+            body: "Do we have to pay?",
+            user_id: 1,
+            event_id: 1
+        },
 
-      2: {
-        id: 2,
-        body: "Are bills included?",
-        user_id: 2,
-        event_id: 1
-      },
+        2: {
+            id: 2,
+            body: "Are bills included?",
+            user_id: 2,
+            event_id: 1
+        },
 
-      3: {
-        id: 3,
-        body: "Who made the chicken soup? it smells delicious!!",
-        user_id: 1,
-        event_id: 1
-      }
+        3: {
+            id: 3,
+            body: "Who made the chicken soup? it smells delicious!!",
+            user_id: 1,
+            event_id: 1
+        }
     },
     
     vote: {
@@ -99,4 +100,3 @@
 
     session: { currentUserId: 2 }
 }
-```
