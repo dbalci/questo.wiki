@@ -1,4 +1,4 @@
-Hello visitor :spock-hand:
+Hello visitor 🖖
 
 Sli.do clone for fullstack project.
 
