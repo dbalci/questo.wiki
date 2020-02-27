@@ -6,7 +6,7 @@ Sli.do clone for fullstack project.
 
 [Questo Live](https://github.com/dbalci/questo/wiki/Home)
 
-* MVP list
+* [MVP list](https://github.com/dbalci/questo/wiki/MVP-list)
 * [Schema](https://github.com/dbalci/questo/wiki/Schema)
 * [Sample State](https://github.com/dbalci/questo/wiki/Sample-State)
 * Frontend routes and components
