@@ -14,10 +14,10 @@
     * SignupFormContainer
     * SignupForm
     
-* /CreateEvent
-    * QuestionComposeContainer
-    * QuestionCompose
+* /events
+    * EventFormContainer
+    * EventList
 
-* /questions
+* /events/:enventId/questions
     * QuestionIndexContainer
     * QuestionIndex
