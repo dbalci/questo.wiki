@@ -8,8 +8,8 @@
 * GET `/api/users` -- Returns all User information.
 * GET `/api/users/:id` -- Returns one Users information for show page.
 * GET `/api/users/:userId/` -- Returns information on all checkins made by a User.
-* POST /api/users -- Creates a new User account.
-* DELETE /api/users/:id -- Deletes a Users account.
+* POST `/api/users` -- Creates a new User account.
+* DELETE `/api/users/:id` -- Deletes a Users account.
 
  ### session ###
 
