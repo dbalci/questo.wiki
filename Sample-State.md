@@ -13,18 +13,6 @@
         }
     },
 
-    organization: {
-        1: {
-            id: 1,
-            name: "GoFlowers",
-        },
-
-        2: {
-            id: 2,
-            name: "TeriTerra",
-        }
-    },
-
     event: {
         1: {
             id: 1,
@@ -90,7 +78,8 @@
     }
 
     ui: {
-        loading: true/false
+        loading: true/false,
+        models: null,
         },
 
     errors: {
