@@ -1,23 +1,23 @@
-* Root
-    * App
-        * NavBar
-        * Main Component
-            * Slide Areas
-        * Logos
-        * Footer
+* `Root`
+    * `App`
+        * `NavBar`
+        * `MainComponent`
+            * `SlideAreas`
+        * `Logos`
+        * `Footer`
 
-* /login
-    * Login Form Container
-    * Login Form
+* `/login`
+    * `LoginFormContainer`
+    * `LoginForm`
  
-* /signup
-    * Signup Form Container
-    * Signup Form
+* `/signup`
+    * `SignupFormContainer`
+    * `SignupForm`
     
-* /events
-    * Event Index Container
-    * Event Form Container
-    * Event List
+* `/events`
+    * `EventIndexContainer`
+    * `EventFormContainer`
+    * `EventList`
 
-* /events/:enventId/questions
-    * Question Model
+* `/events/:enventId/questions`
+    * `QuestionModel`
