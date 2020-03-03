@@ -56,7 +56,7 @@
 |-------------|-----------|-------------------|
 | `user_id`     | integer   | not null          |
 | `question_id` | integer   | not null, indexed |
-| `is_upvote`   | boolean   | not null          |
+| `upvote`      | integer   |                   |
 
 * index on [:question_id, :user_id], unique true
-* index on [:question_id, :is_upvote]
+* index on [:question_id, :upvote]
