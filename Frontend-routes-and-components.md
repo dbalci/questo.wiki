@@ -7,17 +7,17 @@
         * Footer
 
 * /login
-    * LoginFormContainer
-    * LoginForm
+    * Login Form Container
+    * Login Form
  
 * /signup
-    * SignupFormContainer
-    * SignupForm
+    * Signup Form Container
+    * Signup Form
     
 * /events
-    * EventFormContainer
-    * EventList
+    * Event Index Container
+    * Event Form Container
+    * Event List
 
 * /events/:enventId/questions
-    * QuestionIndexContainer
-    * QuestionIndex
+    * Question Model
