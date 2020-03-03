@@ -1,4 +1,4 @@
-##  `user`
+##  `users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -17,13 +17,14 @@
 * index on session_token, unique: true
 
 
-## `event`
+## `events`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `title`           | string    | not null                  |
-| `details`         | string    |                           |
+| `start_date`      | string    |                           |
+| `end_date`        | string    |                           |
 | `code`            | string    | not null, unique, indexed |
 | `organization_id` | integer   | not null, indexed         |
 | `ended`           | boolean   | not null, indexed         |
@@ -34,7 +35,7 @@
 * index on organization_id
 * index on ended
 
-## `question`
+## `questions`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -49,7 +50,7 @@
 * index on event_id
 * index on answered
 
-## `vote`
+## `votes`
 
 | column name | data type | details           |
 |-------------|-----------|-------------------|
