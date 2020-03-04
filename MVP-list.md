@@ -10,7 +10,7 @@ Questo is an app for questions!! This app is collecting questions from a large n
   * New account creation, login, and guest/demo login
   * Users can sign up, sign in, log out
   * Users can use a demo login to try the site
-  * Users can't ask or see questions without logging in 
+  * Users can ask or see questions without logging in with event code
 
 ### 3. Events (2 days)
   * Creating events
