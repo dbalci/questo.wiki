@@ -15,6 +15,7 @@
     * `SignupForm`
     
 * `/events`
+    * `JoinEventContainer`
     * `EventIndexContainer`
     * `EventFormContainer`
     * `EventList`
