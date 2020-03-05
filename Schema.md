@@ -31,8 +31,6 @@
 | `updated_at`      | datetime  | not null                  |
 
 * index on code, unique: true
-* index on organization_id
-* index on ended
 
 ## `questions`
 
@@ -42,8 +40,9 @@
 | `body`        | text      | not null              |
 | `user_id`     | integer   | not null, indexed     |
 | `event_id`    | integer   | not null, indexed     |
-| `created_at`  | datetime  | not null              |
 | `answered`    | boolean   | not null, indexed     |
+| `created_at`  | datetime  | not null              |
+
 
 * index on user_id
 * index on event_id
