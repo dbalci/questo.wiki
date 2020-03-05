@@ -26,7 +26,6 @@
 | `start_date`      | string    |                           |
 | `end_date`        | string    |                           |
 | `code`            | string    | not null, unique, indexed |
-| `organization_id` | integer   | not null, indexed         |
 | `ended`           | boolean   | not null, indexed         |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
