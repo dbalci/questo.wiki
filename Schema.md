@@ -23,10 +23,10 @@
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `title`           | string    | not null                  |
-| `start_date`      | string    |                           |
-| `end_date`        | string    |                           |
+| `start_date`      | string    | not null,                 |
+| `end_date`        | string    | not null,                 |
 | `code`            | string    | not null, unique, indexed |
-| `is_ended`        | boolean   | not null, indexed         |
+| `is_ended`        | boolean   | not null.                 |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -36,12 +36,12 @@
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `body`        | text      | not null              |
-| `user_id`     | integer   | not null, indexed     |
-| `event_id`    | integer   | not null, indexed     |
-| `answered`    | boolean   | not null, indexed     |
-| `created_at`  | datetime  | not null              |
+| `id`          | integer   | not null, primary key.         |
+| `body`        | text      | not null, foreign key          |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `event_id`    | integer   | not null, indexed, foreign key |
+| `answered`    | boolean   | not null, indexed              |
+| `created_at`  | datetime  | not null                       |
 
 
 * index on user_id
