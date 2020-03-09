@@ -18,17 +18,17 @@
 
  ### events ###
 
-* GET `/events` -- Returns all events list.
-* GET	`/events/:id` -- Returns one event question list and participant mode.
-* POST `/events` -- Creates new event.
-* DELETE `/events/:id` -- Deletes event.
+* GET `/api/events` -- Returns all events list.
+* GET	`/api/events/:id` -- Returns one event question list and participant mode.
+* POST `/api/events` -- Creates new event.
+* DELETE `/api/events/:id` -- Deletes event.
 
 
  ### questions ###
 
-* POST `/questions` -- Creates new question.
-* PUT/PATCH `/questions/:id` -- Updates existing question..
-* DELETE `/questions/:id` -- Deletes question.
+* POST `/api/event/questions` -- Creates new question.
+* PUT/PATCH `/api/event/questions/:id` -- Updates existing question..
+* DELETE `/api/event/questions/:id` -- Deletes question.
 
  ### vote ###
 
