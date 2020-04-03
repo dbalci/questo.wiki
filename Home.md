@@ -5,7 +5,7 @@ Sli.do clone for fullstack project.
 
 # Questo Design Documents
 
-[Questo Live](https://dilan-balci-questo.herokuapp.com/)
+[Questo Live](https://questodb.herokuapp.com/#/)
 
 * [MVP list](https://github.com/dbalci/questo/wiki/MVP-list)
 * [Schema](https://github.com/dbalci/questo/wiki/Schema)
