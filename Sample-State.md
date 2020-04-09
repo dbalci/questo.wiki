@@ -18,7 +18,7 @@
             id: 1,
             title: "Rent Money",
             details: "...",
-            code: "AbY846",
+            code: "A846",
             organization_id: 2,
             ended: true
         },
@@ -27,7 +27,7 @@
             id: 2,
             title: "Greenware Ewerywhere",
             details: "...",
-            code: "Roa30L",
+            code: "R30L",
             organization_id: 1,
             ended: true
             },
