@@ -39,21 +39,24 @@
             id: 1,
             body: "Do we have to pay?",
             user_id: 1,
-            event_id: 1
+            event_id: 1,
+            answered: false
         },
 
         2: {
             id: 2,
             body: "Are bills included?",
             user_id: 2,
-            event_id: 1
+            event_id: 1,
+            answered: false
         },
 
         3: {
             id: 3,
             body: "Who made the chicken soup? it smells delicious!!",
             user_id: 1,
-            event_id: 1
+            event_id: 1,
+            answered: false
         }
     },
     
